@@ -1,0 +1,12 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_PASSWORD: lumen
+      POSTGRES_DB: lumen
+    ports:
+      - "5432:5432"
+    volumes:
+      - lumen-pg:/var/lib/postgresql/data
+volumes:
+  lumen-pg:

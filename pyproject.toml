@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lumen-rag"
+version = "0.1.0"
+description = "Production-style RAG support copilot: version-aware chunking, pgvector, hybrid search with reranking, evaluation, access control, incremental sync and a semantic cache."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Hardik Bahri" }]
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "psycopg[binary]>=3.1",
+    "pgvector>=0.2",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+local = ["spacy>=3.8,<3.9"]
+rerank = ["sentence-transformers>=3.0"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+lumen = "lumen_rag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,12 @@
+{"q": "What is the Pro plan rate limit?", "must_contain": "Plan: Pro; Rate limit: 1,500", "note": "no version -> latest"}
+{"q": "What is the Pro plan rate limit on 3.1?", "must_contain": "Plan: Pro; Rate limit: 1,000", "note": "version filter"}
+{"q": "Free plan requests per minute on 3.1", "must_contain": "Plan: Free; Rate limit: 100"}
+{"q": "my customer keeps getting kicked out when they call the API too fast", "must_contain": "HTTP 429", "note": "messy real-user wording"}
+{"q": "we hit 429s, how long should the client wait before retrying?", "must_contain": "HTTP 429"}
+{"q": "what does ERR_QUOTA_4021 mean", "must_contain": "ERR_QUOTA_4021"}
+{"q": "daily quota used up, how do I reset it", "must_contain": "ERR_QUOTA_4021"}
+{"q": "error says burst limit passed for a single second", "must_contain": "ERR_QUOTA_4022"}
+{"q": "can I get a refund", "must_contain": "refund"}
+{"q": "do you offer a per-endpoint limit for the search endpoint", "must_contain": "Per-endpoint", "note": "only exists in 3.2"}
+{"q": "how do I change my billing email", "must_contain": "billing"}
+{"q": "does Lumen support SSO with Okta", "must_contain": null, "note": "NOT in corpus: should abstain (used from Problem 6)"}

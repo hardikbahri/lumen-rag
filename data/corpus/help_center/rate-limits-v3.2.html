@@ -1,0 +1,23 @@
+<html><head><title>API Rate Limits</title>
+<meta name="doc-id" content="rate-limits"><meta name="version" content="3.2"><meta name="updated" content="2026-06-03"></head>
+<body><nav>Home | Products | Pricing | Contact support | Sign in</nav>
+<article>
+<h1>API Rate Limits</h1>
+<h2>Overview</h2>
+<p>Lumen Cloud limits how many API requests an account can make so that one customer cannot slow down the platform for everyone else.</p>
+<p>Limits are applied per account, not per API key.</p>
+<h2>Limits by plan</h2>
+<table><caption>API rate limits by plan</caption>
+<tr><th>Plan</th><th>Rate limit</th><th>Burst</th><th>Daily quota</th></tr>
+<tr><td>Free</td><td>100 requests/min</td><td>20</td><td>10,000</td></tr>
+<tr><td>Pro</td><td>1,500 requests/min</td><td>300</td><td>750,000</td></tr>
+<tr><td>Enterprise</td><td>10,000 requests/min</td><td>2,000</td><td>Unlimited</td></tr>
+</table>
+<h2>Per-endpoint limits</h2>
+<p>The /export endpoint has its own limit of 10 requests per minute on every plan, because exports are expensive to run.</p>
+<h2>Handling 429 errors</h2>
+<p>When you exceed the limit, the API returns HTTP 429. Wait for the number of seconds in the Retry-After header before retrying.</p>
+<p>Retrying immediately makes the problem worse. Use exponential backoff with jitter.</p>
+</article>
+<footer>Copyright Lumen Cloud. All rights reserved. Privacy | Terms</footer>
+</body></html>
